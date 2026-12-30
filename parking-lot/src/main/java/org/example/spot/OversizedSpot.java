@@ -7,6 +7,11 @@ public class OversizedSpot implements ParkingSpot {
     private int spotNumber;
     private Vehicle vehicle;
 
+    public OversizedSpot(int spotNumber) {
+        this.spotNumber = spotNumber;
+        this.vehicle = null;
+    }
+
     @Override
     public boolean isAvailable() {
         return this.vehicle == null;
